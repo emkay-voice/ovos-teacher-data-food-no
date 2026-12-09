@@ -1,0 +1,16 @@
+{
+ "id": "food-no",
+ "country": "NO",
+ "langs": [
+  "nb",
+  "nn",
+  "no"
+ ],
+ "name": "Matvaretabellen",
+ "source": "Matvaretabellen, Mattilsynet (Norwegian Food Safety Authority)",
+ "url": "https://www.matvaretabellen.no",
+ "license": "Open data – source must be credited (Matvaretabellen, Mattilsynet); licence name to be confirmed",
+ "license_url": "https://www.matvaretabellen.no/en/about/",
+ "credit": "Næringsinnhold fra Matvaretabellen, Mattilsynet (www.matvaretabellen.no). Nutrient values from the Norwegian Food Composition Table, Mattilsynet.",
+ "checked": "2026-12-09"
+}

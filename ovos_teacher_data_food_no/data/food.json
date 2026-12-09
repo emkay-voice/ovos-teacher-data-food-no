@@ -1,0 +1,1179 @@
+{
+ "id": "food-no",
+ "country": "NO",
+ "langs": [
+  "nb",
+  "nn",
+  "no"
+ ],
+ "name": "Matvaretabellen",
+ "source": "Matvaretabellen, Mattilsynet (Norwegian Food Safety Authority)",
+ "url": "https://www.matvaretabellen.no",
+ "license": "Open data – source must be credited (Matvaretabellen, Mattilsynet); licence name to be confirmed",
+ "license_url": "https://www.matvaretabellen.no/en/about/",
+ "credit": "Næringsinnhold fra Matvaretabellen, Mattilsynet (www.matvaretabellen.no). Nutrient values from the Norwegian Food Composition Table, Mattilsynet.",
+ "checked": "2026-12-09",
+ "per": "100 g",
+ "units": {
+  "energy_kcal": "kcal",
+  "energy_kj": "kJ",
+  "protein": "g",
+  "fat": "g",
+  "carbohydrate": "g",
+  "fibre": "g",
+  "sugar": "g",
+  "vitamin_c": "mg",
+  "vitamin_a": "µg",
+  "vitamin_d": "µg",
+  "vitamin_b12": "µg",
+  "folate": "µg",
+  "calcium": "mg",
+  "iron": "mg",
+  "potassium": "mg",
+  "sodium": "mg",
+  "magnesium": "mg",
+  "zinc": "mg"
+ },
+ "foods": {
+  "carrot": {
+   "code": "06.036",
+   "name": "Carrot, Norwegian, raw",
+   "per_100g": {
+    "energy_kcal": 25.0,
+    "energy_kj": 107.0,
+    "fibre": 2.0,
+    "vitamin_a": 474.0,
+    "potassium": 233.0,
+    "vitamin_b12": 0.0,
+    "sodium": 18.0,
+    "vitamin_c": 1.0,
+    "zinc": 0.2,
+    "protein": 0.0,
+    "magnesium": 11.0,
+    "carbohydrate": 5.3,
+    "iron": 0.2,
+    "folate": 27.0,
+    "sugar": 5.3,
+    "vitamin_d": 0.0,
+    "fat": 0.0,
+    "calcium": 30.0
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 80
+   }
+  },
+  "broccoli": {
+   "code": "06.748",
+   "name": "Broccoli, unspecified, raw",
+   "per_100g": {
+    "energy_kcal": 26.0,
+    "energy_kj": 110.0,
+    "magnesium": 26.0,
+    "fibre": 3.0,
+    "vitamin_b12": 0.0,
+    "vitamin_c": 23.0,
+    "zinc": 0.4,
+    "calcium": 51.0,
+    "protein": 2.9,
+    "sodium": 24.0,
+    "vitamin_a": 14.0,
+    "vitamin_d": 0.0,
+    "fat": 0.0,
+    "potassium": 434.0,
+    "iron": 0.8,
+    "folate": 105.0,
+    "sugar": 2.2,
+    "carbohydrate": 2.2
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 25
+   }
+  },
+  "cucumber": {
+   "code": "06.010",
+   "name": "Cucumber, Norwegian, raw",
+   "per_100g": {
+    "energy_kcal": 9.0,
+    "energy_kj": 38.0,
+    "iron": 0.2,
+    "vitamin_b12": 0.0,
+    "folate": 8.0,
+    "potassium": 175.0,
+    "fat": 0.0,
+    "sodium": 1.0,
+    "zinc": 0.1,
+    "fibre": 0.4,
+    "vitamin_a": 3.0,
+    "vitamin_c": 2.0,
+    "magnesium": 9.0,
+    "carbohydrate": 1.3,
+    "calcium": 19.0,
+    "protein": 0.8,
+    "sugar": 1.3,
+    "vitamin_d": 0.0
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 325
+   }
+  },
+  "lettuce": {
+   "code": "06.059",
+   "name": "Lettuce, Iceberg, raw",
+   "per_100g": {
+    "energy_kcal": 12.0,
+    "energy_kj": 52.0,
+    "zinc": 0.2,
+    "fibre": 0.6,
+    "sugar": 1.8,
+    "carbohydrate": 1.8,
+    "vitamin_b12": 0.0,
+    "fat": 0.0,
+    "magnesium": 9.0,
+    "protein": 1.0,
+    "vitamin_a": 9.0,
+    "folate": 47.0,
+    "vitamin_d": 0.0,
+    "sodium": 14.0,
+    "vitamin_c": 1.0,
+    "potassium": 245.0,
+    "iron": 0.4,
+    "calcium": 20.0
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 470
+   }
+  },
+  "onion": {
+   "code": "06.042",
+   "name": "Onion, Norwegian, raw",
+   "per_100g": {
+    "energy_kcal": 30.0,
+    "energy_kj": 124.0,
+    "calcium": 19.0,
+    "vitamin_b12": 0.0,
+    "vitamin_c": 3.0,
+    "sodium": 1.0,
+    "protein": 1.0,
+    "magnesium": 10.0,
+    "folate": 30.0,
+    "zinc": 0.2,
+    "vitamin_a": 0.0,
+    "fibre": 4.0,
+    "iron": 0.2,
+    "sugar": 4.4,
+    "vitamin_d": 0.0,
+    "fat": 0.0,
+    "potassium": 185.0,
+    "carbohydrate": 4.4
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 160
+   }
+  },
+  "tomato": {
+   "code": "06.069",
+   "name": "Tomato, Norwegian, raw",
+   "per_100g": {
+    "energy_kcal": 12.0,
+    "energy_kj": 51.0,
+    "sugar": 2.1,
+    "calcium": 9.0,
+    "fibre": 1.0,
+    "vitamin_b12": 0.0,
+    "sodium": 1.0,
+    "zinc": 0.1,
+    "vitamin_c": 15.0,
+    "vitamin_a": 22.0,
+    "potassium": 245.0,
+    "protein": 0.4,
+    "iron": 0.2,
+    "folate": 14.0,
+    "magnesium": 7.0,
+    "vitamin_d": 0.0,
+    "fat": 0.0,
+    "carbohydrate": 2.1
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 95
+   }
+  },
+  "apple": {
+   "code": "06.529",
+   "name": "Apple, Norwegian, raw",
+   "per_100g": {
+    "energy_kcal": 49.0,
+    "energy_kj": 206.0,
+    "vitamin_c": 5.0,
+    "vitamin_b12": 0.0,
+    "sodium": 0.0,
+    "vitamin_a": 1.0,
+    "protein": 0.0,
+    "sugar": 10.6,
+    "iron": 0.1,
+    "carbohydrate": 11.0,
+    "magnesium": 4.0,
+    "vitamin_d": 0.0,
+    "fibre": 2.0,
+    "potassium": 63.0,
+    "calcium": 3.0,
+    "fat": 0.1,
+    "folate": 3.0,
+    "zinc": 0.0
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 125
+   }
+  },
+  "banana": {
+   "code": "06.525",
+   "name": "Banana, raw",
+   "per_100g": {
+    "energy_kcal": 88.0,
+    "energy_kj": 374.0,
+    "fat": 0.2,
+    "folate": 38.0,
+    "calcium": 7.0,
+    "vitamin_b12": 0.0,
+    "carbohydrate": 19.7,
+    "vitamin_c": 11.0,
+    "sugar": 15.4,
+    "fibre": 2.0,
+    "potassium": 348.0,
+    "zinc": 0.2,
+    "vitamin_a": 4.0,
+    "iron": 0.3,
+    "vitamin_d": 0.0,
+    "sodium": 0.0,
+    "protein": 1.1,
+    "magnesium": 28.0
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 120
+   }
+  },
+  "orange": {
+   "code": "06.520",
+   "name": "Orange, raw",
+   "per_100g": {
+    "energy_kcal": 41.0,
+    "energy_kj": 174.0,
+    "carbohydrate": 8.2,
+    "vitamin_b12": 0.0,
+    "fat": 0.1,
+    "calcium": 30.0,
+    "iron": 0.1,
+    "fibre": 2.0,
+    "potassium": 158.0,
+    "sugar": 8.2,
+    "folate": 46.0,
+    "vitamin_a": 4.0,
+    "protein": 0.9,
+    "vitamin_d": 0.0,
+    "magnesium": 10.0,
+    "zinc": 0.1,
+    "vitamin_c": 54.0,
+    "sodium": 1.0
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 35
+   }
+  },
+  "pear": {
+   "code": "06.760",
+   "name": "Pear, unspecified, raw",
+   "per_100g": {
+    "energy_kcal": 44.0,
+    "energy_kj": 185.0,
+    "vitamin_a": 2.0,
+    "zinc": 0.1,
+    "vitamin_b12": 0.0,
+    "calcium": 10.0,
+    "fibre": 3.0,
+    "protein": 0.4,
+    "folate": 7.0,
+    "fat": 0.1,
+    "sodium": 1.0,
+    "magnesium": 9.0,
+    "potassium": 207.0,
+    "vitamin_c": 4.0,
+    "iron": 0.2,
+    "vitamin_d": 0.0,
+    "sugar": 8.8,
+    "carbohydrate": 8.8
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 205
+   }
+  },
+  "bread": {
+   "code": "05.060",
+   "name": "Bread, white (0-25 %), industrially made",
+   "per_100g": {
+    "energy_kcal": 255.0,
+    "energy_kj": 1077.94,
+    "magnesium": 28.0,
+    "fibre": 4.0,
+    "calcium": 15.0,
+    "sugar": 0.9,
+    "iron": 0.9,
+    "fat": 3.4,
+    "vitamin_d": 0.1,
+    "potassium": 149.0,
+    "vitamin_a": 4.0,
+    "sodium": 455.0,
+    "folate": 25.0,
+    "protein": 8.5,
+    "zinc": 0.8,
+    "vitamin_b12": 0.0,
+    "vitamin_c": 1.0,
+    "carbohydrate": 45.7
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 40
+   }
+  },
+  "rye_bread": {
+   "code": "05.273",
+   "name": "Bread, rye, coarse (50-75 %), industrially made",
+   "per_100g": {
+    "energy_kcal": 255.0,
+    "energy_kj": 1075.4,
+    "vitamin_c": 0.0,
+    "zinc": 1.6,
+    "protein": 6.7,
+    "calcium": 23.0,
+    "carbohydrate": 47.4,
+    "fat": 1.9,
+    "fibre": 10.0,
+    "iron": 1.5,
+    "potassium": 281.0,
+    "vitamin_d": 0.0,
+    "vitamin_a": 0.0,
+    "sugar": 6.1,
+    "vitamin_b12": 0.0,
+    "folate": 32.0,
+    "magnesium": 56.0,
+    "sodium": 167.0
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 60
+   }
+  },
+  "rice": {
+   "code": "05.289",
+   "name": "Rice, white, long-grain, cooked",
+   "per_100g": {
+    "energy_kcal": 111.0,
+    "energy_kj": 470.0,
+    "vitamin_c": 0.0,
+    "magnesium": 3.0,
+    "fibre": 0.3,
+    "sugar": 0.0,
+    "fat": 0.2,
+    "vitamin_d": 0.0,
+    "carbohydrate": 24.5,
+    "vitamin_a": 0.0,
+    "iron": 0.0,
+    "potassium": 10.0,
+    "calcium": 0.0,
+    "sodium": 0.0,
+    "folate": 2.0,
+    "protein": 2.5,
+    "vitamin_b12": 0.0,
+    "zinc": 0.4
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 160
+   }
+  },
+  "potato": {
+   "code": "06.096",
+   "name": "Potatoes, storage, boiled",
+   "per_100g": {
+    "energy_kcal": 94.0,
+    "energy_kj": 397.0,
+    "folate": 17.0,
+    "potassium": 522.0,
+    "carbohydrate": 19.9,
+    "protein": 2.3,
+    "vitamin_c": 11.0,
+    "iron": 0.8,
+    "zinc": 0.3,
+    "sugar": 2.0,
+    "fat": 0.1,
+    "fibre": 2.0,
+    "vitamin_d": 0.0,
+    "vitamin_a": 0.0,
+    "calcium": 11.0,
+    "magnesium": 38.0,
+    "sodium": 2.0,
+    "vitamin_b12": 0.0
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 170
+   }
+  },
+  "chicken": {
+   "code": "03.481",
+   "name": "Chicken fillet, fried without fat",
+   "per_100g": {
+    "energy_kcal": 134.0,
+    "energy_kj": 568.0,
+    "vitamin_b12": 0.2,
+    "vitamin_a": 7.0,
+    "potassium": 346.0,
+    "sodium": 59.0,
+    "carbohydrate": 0.0,
+    "vitamin_c": 3.0,
+    "iron": 0.4,
+    "magnesium": 31.0,
+    "protein": 29.1,
+    "sugar": 0.0,
+    "fat": 2.0,
+    "fibre": 0.0,
+    "vitamin_d": 0.0,
+    "calcium": 5.0,
+    "zinc": 0.8,
+    "folate": 7.0
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 150
+   }
+  },
+  "fish": {
+   "code": "04.347",
+   "name": "Cod, fillet, simmered",
+   "per_100g": {
+    "energy_kcal": 100.0,
+    "energy_kj": 425.0,
+    "vitamin_d": 0.8,
+    "vitamin_c": 0.0,
+    "sodium": 103.0,
+    "fat": 1.5,
+    "vitamin_b12": 1.7,
+    "zinc": 0.6,
+    "iron": 0.2,
+    "carbohydrate": 0.0,
+    "calcium": 18.0,
+    "sugar": 0.0,
+    "fibre": 0.0,
+    "potassium": 533.0,
+    "folate": 13.0,
+    "vitamin_a": 8.0,
+    "protein": 21.8,
+    "magnesium": 35.0
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 85
+   }
+  },
+  "egg": {
+   "code": "02.001",
+   "name": "Egg, raw",
+   "per_100g": {
+    "energy_kcal": 149.0,
+    "energy_kj": 620.0,
+    "vitamin_a": 175.0,
+    "fat": 10.7,
+    "calcium": 55.0,
+    "vitamin_d": 2.5,
+    "protein": 13.0,
+    "iron": 2.0,
+    "vitamin_c": 0.0,
+    "folate": 68.0,
+    "zinc": 1.4,
+    "sodium": 145.0,
+    "potassium": 140.0,
+    "fibre": 0.0,
+    "vitamin_b12": 1.3,
+    "magnesium": 13.0,
+    "sugar": 0.3,
+    "carbohydrate": 0.3
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 55
+   }
+  },
+  "beans": {
+   "code": "06.252",
+   "name": "Beans, red, kidney, cooked",
+   "per_100g": {
+    "energy_kcal": 116.0,
+    "energy_kj": 485.0,
+    "vitamin_c": 0.0,
+    "potassium": 484.0,
+    "sugar": 1.6,
+    "iron": 2.2,
+    "fat": 0.7,
+    "carbohydrate": 10.5,
+    "zinc": 1.1,
+    "vitamin_d": 0.0,
+    "magnesium": 59.0,
+    "vitamin_a": 0.0,
+    "folate": 23.0,
+    "sodium": 0.0,
+    "calcium": 43.0,
+    "protein": 9.3,
+    "vitamin_b12": 0.0,
+    "fibre": 15.0
+   }
+  },
+  "lentils": {
+   "code": "06.105",
+   "name": "Lentils, green, cooked",
+   "per_100g": {
+    "energy_kcal": 99.0,
+    "energy_kj": 414.0,
+    "iron": 2.4,
+    "fibre": 9.0,
+    "vitamin_c": 0.0,
+    "sodium": 191.0,
+    "sugar": 0.7,
+    "zinc": 1.3,
+    "protein": 7.8,
+    "fat": 0.8,
+    "vitamin_a": 1.0,
+    "carbohydrate": 10.7,
+    "calcium": 19.0,
+    "vitamin_d": 0.0,
+    "folate": 23.0,
+    "potassium": 262.0,
+    "magnesium": 32.0,
+    "vitamin_b12": 0.0
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 215
+   }
+  },
+  "milk": {
+   "code": "01.231",
+   "name": "Milk, semi-skimmed, 0,5 % fat, unspecified",
+   "per_100g": {
+    "energy_kcal": 37.0,
+    "energy_kj": 156.0,
+    "vitamin_b12": 0.6,
+    "folate": 4.0,
+    "sodium": 41.0,
+    "iron": 0.0,
+    "vitamin_d": 0.7,
+    "magnesium": 11.0,
+    "potassium": 174.0,
+    "zinc": 0.4,
+    "fat": 0.5,
+    "sugar": 4.5,
+    "vitamin_a": 4.0,
+    "protein": 3.6,
+    "carbohydrate": 4.5,
+    "fibre": 0.0,
+    "vitamin_c": 0.0,
+    "calcium": 133.0
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 200
+   }
+  },
+  "cheese": {
+   "code": "01.027",
+   "name": "Cheese, hard, Cheddar",
+   "per_100g": {
+    "energy_kcal": 389.0,
+    "energy_kj": 1614.1,
+    "zinc": 3.4,
+    "potassium": 70.0,
+    "folate": 31.0,
+    "sodium": 800.0,
+    "vitamin_b12": 2.4,
+    "iron": 0.2,
+    "protein": 25.0,
+    "vitamin_d": 0.3,
+    "vitamin_c": 0.0,
+    "vitamin_a": 376.0,
+    "fat": 32.0,
+    "magnesium": 24.0,
+    "fibre": 0.0,
+    "sugar": 0.3,
+    "carbohydrate": 0.3,
+    "calcium": 660.0
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 20
+   }
+  },
+  "yoghurt": {
+   "code": "01.011",
+   "name": "Yoghurt, whole milk, plain",
+   "per_100g": {
+    "energy_kcal": 69.0,
+    "energy_kj": 289.0,
+    "vitamin_a": 41.0,
+    "vitamin_b12": 0.5,
+    "potassium": 221.0,
+    "magnesium": 16.0,
+    "zinc": 0.6,
+    "iron": 0.1,
+    "vitamin_d": 0.0,
+    "sugar": 5.6,
+    "calcium": 160.0,
+    "folate": 4.0,
+    "vitamin_c": 0.0,
+    "protein": 4.0,
+    "fibre": 0.0,
+    "fat": 3.4,
+    "sodium": 50.0,
+    "carbohydrate": 5.6
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 18
+   }
+  },
+  "butter": {
+   "code": "08.005",
+   "name": "Butter",
+   "per_100g": {
+    "energy_kcal": 744.0,
+    "energy_kj": 3059.5,
+    "vitamin_d": 10.0,
+    "vitamin_c": 0.0,
+    "vitamin_a": 781.0,
+    "potassium": 32.0,
+    "iron": 0.1,
+    "fat": 82.0,
+    "magnesium": 0.0,
+    "sugar": 0.5,
+    "protein": 1.0,
+    "sodium": 440.0,
+    "calcium": 17.0,
+    "folate": 0.0,
+    "vitamin_b12": 0.1,
+    "fibre": 0.0,
+    "zinc": 0.0,
+    "carbohydrate": 0.5
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 10
+   }
+  },
+  "oil": {
+   "code": "08.235",
+   "name": "Oil, rapeseed",
+   "per_100g": {
+    "energy_kcal": 892.0,
+    "energy_kj": 3666.4,
+    "vitamin_b12": 0.0,
+    "fat": 99.0,
+    "potassium": 0.0,
+    "folate": 0.0,
+    "iron": 0.0,
+    "carbohydrate": 0.0,
+    "sugar": 0.0,
+    "sodium": 0.0,
+    "vitamin_c": 0.0,
+    "vitamin_a": 0.0,
+    "vitamin_d": 0.0,
+    "protein": 0.2,
+    "fibre": 0.0,
+    "zinc": 0.0,
+    "calcium": 0.0,
+    "magnesium": 0.0
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 10
+   }
+  },
+  "sweets": {
+   "code": "09.106",
+   "name": "Sweets mix, without chocolate",
+   "per_100g": {
+    "energy_kcal": 369.0,
+    "energy_kj": 1569.67,
+    "sugar": 61.8,
+    "vitamin_b12": 0.0,
+    "zinc": 0.0,
+    "protein": 3.8,
+    "folate": 0.0,
+    "calcium": 0.0,
+    "fibre": 0.0,
+    "magnesium": 7.0,
+    "potassium": 3.0,
+    "vitamin_c": 0.0,
+    "vitamin_a": 0.0,
+    "iron": 0.2,
+    "vitamin_d": 0.0,
+    "fat": 0.0,
+    "sodium": 22.0,
+    "carbohydrate": 88.5
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 3
+   }
+  },
+  "cake": {
+   "code": "05.111",
+   "name": "Cake, sponge, plain",
+   "per_100g": {
+    "energy_kcal": 294.0,
+    "energy_kj": 1241.32,
+    "protein": 10.4,
+    "vitamin_c": 0.0,
+    "vitamin_a": 74.0,
+    "vitamin_d": 1.3,
+    "sugar": 29.1,
+    "vitamin_b12": 0.7,
+    "fibre": 1.0,
+    "folate": 20.0,
+    "carbohydrate": 48.8,
+    "sodium": 112.0,
+    "iron": 1.4,
+    "potassium": 129.0,
+    "zinc": 1.0,
+    "magnesium": 17.0,
+    "calcium": 38.0,
+    "fat": 6.1
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 80
+   }
+  },
+  "fizzy_drink": {
+   "code": "13.045",
+   "name": "Soft drinks, cola, with sugar",
+   "per_100g": {
+    "energy_kcal": 42.0,
+    "energy_kj": 180.0,
+    "sugar": 10.6,
+    "iron": 0.0,
+    "folate": 0.0,
+    "vitamin_b12": 0.0,
+    "vitamin_c": 0.0,
+    "sodium": 2.0,
+    "zinc": 0.0,
+    "carbohydrate": 10.6,
+    "calcium": 2.0,
+    "vitamin_a": 0.0,
+    "fat": 0.0,
+    "vitamin_d": 0.0,
+    "potassium": 0.0,
+    "fibre": 0.0,
+    "magnesium": 0.0,
+    "protein": 0.0
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 200
+   }
+  },
+  "salmon": {
+   "code": "04.220",
+   "name": "Salmon, farmed, raw",
+   "per_100g": {
+    "energy_kcal": 223.0,
+    "energy_kj": 927.0,
+    "vitamin_b12": 5.3,
+    "magnesium": 26.0,
+    "vitamin_d": 7.0,
+    "carbohydrate": 0.0,
+    "sugar": 0.0,
+    "protein": 19.9,
+    "vitamin_c": 0.0,
+    "folate": 7.0,
+    "potassium": 451.0,
+    "iron": 0.3,
+    "calcium": 7.0,
+    "sodium": 46.0,
+    "fibre": 0.0,
+    "zinc": 0.4,
+    "vitamin_a": 26.0,
+    "fat": 15.9
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 125
+   }
+  },
+  "beef": {
+   "code": "03.138",
+   "name": "Beef, minced meat, fried without fat",
+   "per_100g": {
+    "energy_kcal": 238.0,
+    "energy_kj": 994.0,
+    "vitamin_a": 23.0,
+    "fat": 15.3,
+    "vitamin_c": 0.0,
+    "protein": 25.1,
+    "carbohydrate": 0.0,
+    "vitamin_b12": 2.9,
+    "sugar": 0.0,
+    "zinc": 6.1,
+    "fibre": 0.0,
+    "sodium": 547.0,
+    "calcium": 9.0,
+    "iron": 2.6,
+    "potassium": 294.0,
+    "folate": 4.0,
+    "vitamin_d": 0.2,
+    "magnesium": 21.0
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 280
+   }
+  },
+  "nuts": {
+   "code": "06.107",
+   "name": "Almonds",
+   "per_100g": {
+    "energy_kcal": 601.0,
+    "energy_kj": 2485.1,
+    "zinc": 3.3,
+    "carbohydrate": 6.6,
+    "vitamin_b12": 0.0,
+    "fibre": 11.0,
+    "folate": 76.0,
+    "vitamin_c": 1.0,
+    "magnesium": 260.0,
+    "calcium": 260.0,
+    "iron": 3.4,
+    "fat": 52.1,
+    "protein": 21.2,
+    "vitamin_a": 0.0,
+    "sodium": 1.0,
+    "potassium": 745.0,
+    "vitamin_d": 0.0,
+    "sugar": 6.6
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 20
+   }
+  },
+  "peas": {
+   "code": "06.027",
+   "name": "Peas, frozen",
+   "per_100g": {
+    "energy_kcal": 65.0,
+    "energy_kj": 271.0,
+    "folate": 32.0,
+    "vitamin_a": 27.0,
+    "vitamin_b12": 0.0,
+    "vitamin_c": 19.0,
+    "sugar": 4.1,
+    "protein": 4.9,
+    "fat": 0.4,
+    "iron": 1.4,
+    "calcium": 36.0,
+    "carbohydrate": 6.0,
+    "fibre": 9.0,
+    "magnesium": 33.0,
+    "vitamin_d": 0.0,
+    "zinc": 0.9,
+    "potassium": 220.0,
+    "sodium": 6.0
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 12
+   }
+  },
+  "spinach": {
+   "code": "06.064",
+   "name": "Spinach, raw",
+   "per_100g": {
+    "energy_kcal": 17.0,
+    "energy_kj": 70.0,
+    "magnesium": 63.0,
+    "folate": 170.0,
+    "vitamin_c": 11.0,
+    "sodium": 40.0,
+    "vitamin_b12": 0.0,
+    "carbohydrate": 0.1,
+    "calcium": 158.0,
+    "fat": 0.0,
+    "zinc": 0.4,
+    "potassium": 735.0,
+    "protein": 2.8,
+    "vitamin_a": 317.0,
+    "iron": 2.3,
+    "vitamin_d": 0.0,
+    "fibre": 3.0,
+    "sugar": 0.1
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 65
+   }
+  },
+  "kiwi": {
+   "code": "06.539",
+   "name": "Kiwi fruit, raw",
+   "per_100g": {
+    "energy_kcal": 51.0,
+    "energy_kj": 213.0,
+    "vitamin_a": 2.0,
+    "protein": 0.9,
+    "vitamin_b12": 0.0,
+    "sugar": 8.6,
+    "carbohydrate": 8.6,
+    "iron": 0.2,
+    "sodium": 1.0,
+    "magnesium": 15.0,
+    "zinc": 0.1,
+    "calcium": 38.0,
+    "potassium": 295.0,
+    "vitamin_d": 0.0,
+    "fat": 0.7,
+    "vitamin_c": 91.0,
+    "folate": 16.0,
+    "fibre": 3.0
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 15
+   }
+  },
+  "blueberries": {
+   "code": "06.502",
+   "name": "Blueberries, raw",
+   "per_100g": {
+    "energy_kcal": 51.0,
+    "energy_kj": 215.0,
+    "fat": 0.9,
+    "vitamin_b12": 0.0,
+    "carbohydrate": 7.5,
+    "potassium": 122.0,
+    "sugar": 7.5,
+    "magnesium": 11.0,
+    "vitamin_c": 12.0,
+    "zinc": 0.3,
+    "vitamin_d": 0.0,
+    "vitamin_a": 8.0,
+    "protein": 1.0,
+    "sodium": 0.0,
+    "fibre": 5.0,
+    "iron": 0.4,
+    "calcium": 29.0,
+    "folate": 31.0
+   }
+  },
+  "avocado": {
+   "code": "06.524",
+   "name": "Avocado, raw",
+   "per_100g": {
+    "energy_kcal": 191.0,
+    "energy_kj": 787.0,
+    "vitamin_c": 1.0,
+    "vitamin_b12": 0.0,
+    "magnesium": 27.0,
+    "folate": 31.0,
+    "zinc": 0.6,
+    "sodium": 7.0,
+    "iron": 0.5,
+    "carbohydrate": 0.4,
+    "fat": 19.6,
+    "vitamin_a": 4.0,
+    "potassium": 583.0,
+    "vitamin_d": 0.0,
+    "protein": 1.8,
+    "fibre": 3.0,
+    "sugar": 0.4,
+    "calcium": 19.0
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 220
+   }
+  },
+  "chocolate": {
+   "code": "09.133",
+   "name": "Chocolate, dark, 70 % cocoa",
+   "per_100g": {
+    "energy_kcal": 578.0,
+    "energy_kj": 2395.8,
+    "vitamin_d": 3.7,
+    "potassium": 560.0,
+    "carbohydrate": 31.9,
+    "calcium": 51.0,
+    "fat": 43.9,
+    "fibre": 11.0,
+    "protein": 8.4,
+    "vitamin_b12": 0.3,
+    "folate": 15.0,
+    "sugar": 28.2,
+    "magnesium": 170.0,
+    "sodium": 5.0,
+    "vitamin_a": 1.0,
+    "vitamin_c": 0.0,
+    "zinc": 2.6,
+    "iron": 9.4
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 100
+   }
+  },
+  "crisps": {
+   "code": "06.007",
+   "name": "Potato crisps",
+   "per_100g": {
+    "energy_kcal": 502.0,
+    "energy_kj": 2093.1,
+    "fat": 29.3,
+    "vitamin_c": 16.0,
+    "fibre": 6.0,
+    "vitamin_b12": 0.0,
+    "potassium": 1220.0,
+    "folate": 37.0,
+    "sodium": 437.0,
+    "magnesium": 69.0,
+    "protein": 6.1,
+    "vitamin_a": 0.0,
+    "iron": 1.3,
+    "carbohydrate": 50.5,
+    "calcium": 9.0,
+    "vitamin_d": 0.0,
+    "sugar": 0.5,
+    "zinc": 0.9
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 400
+   }
+  },
+  "orange_juice": {
+   "code": "06.568",
+   "name": "Orange juice, from concentrate",
+   "per_100g": {
+    "energy_kcal": 43.0,
+    "energy_kj": 181.0,
+    "iron": 0.1,
+    "folate": 32.0,
+    "vitamin_b12": 0.0,
+    "vitamin_a": 3.0,
+    "potassium": 164.0,
+    "sodium": 3.0,
+    "sugar": 9.6,
+    "protein": 0.6,
+    "calcium": 12.0,
+    "fat": 0.2,
+    "fibre": 0.0,
+    "vitamin_c": 31.0,
+    "carbohydrate": 9.6,
+    "vitamin_d": 0.0,
+    "magnesium": 10.0,
+    "zinc": 0.1
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 200
+   }
+  },
+  "honey": {
+   "code": "09.003",
+   "name": "Honey",
+   "per_100g": {
+    "energy_kcal": 317.0,
+    "energy_kj": 1346.4,
+    "calcium": 6.0,
+    "potassium": 52.0,
+    "folate": 2.0,
+    "sugar": 78.9,
+    "zinc": 0.2,
+    "vitamin_c": 1.0,
+    "vitamin_a": 0.0,
+    "carbohydrate": 78.9,
+    "fat": 0.0,
+    "vitamin_d": 0.0,
+    "protein": 0.3,
+    "sodium": 4.0,
+    "fibre": 0.0,
+    "vitamin_b12": 0.0,
+    "magnesium": 2.0,
+    "iron": 0.4
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 15
+   }
+  },
+  "liver_paste": {
+   "code": "03.471",
+   "name": "Liver paste",
+   "per_100g": {
+    "energy_kcal": 237.0,
+    "energy_kj": 981.0,
+    "fibre": 0.0,
+    "sodium": 700.0,
+    "sugar": 1.5,
+    "vitamin_c": 20.0,
+    "magnesium": 10.0,
+    "iron": 5.7,
+    "carbohydrate": 4.3,
+    "vitamin_d": 0.0,
+    "calcium": 6.0,
+    "protein": 9.9,
+    "folate": 190.0,
+    "potassium": 150.0,
+    "zinc": 2.8,
+    "vitamin_a": 2428.0,
+    "fat": 20.0,
+    "vitamin_b12": 7.3
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 20
+   }
+  },
+  "peanut_butter": {
+   "code": "06.559",
+   "name": "Peanut butter",
+   "per_100g": {
+    "energy_kcal": 621.0,
+    "energy_kj": 2570.1,
+    "magnesium": 180.0,
+    "folate": 53.0,
+    "fat": 51.8,
+    "vitamin_d": 0.0,
+    "vitamin_b12": 0.0,
+    "sodium": 350.0,
+    "potassium": 700.0,
+    "carbohydrate": 13.1,
+    "calcium": 37.0,
+    "iron": 2.1,
+    "vitamin_c": 0.0,
+    "vitamin_a": 0.0,
+    "protein": 22.8,
+    "zinc": 3.0,
+    "fibre": 5.0,
+    "sugar": 6.7
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 17
+   }
+  }
+ }
+}
