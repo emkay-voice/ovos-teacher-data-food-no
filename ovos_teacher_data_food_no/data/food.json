@@ -1035,6 +1035,34 @@
     "grams": 100
    }
   },
+  "milk_chocolate": {
+   "code": "09.017",
+   "name": "Chocolate bar, milk",
+   "per_100g": {
+    "energy_kcal": 541.0,
+    "energy_kj": 2256.3,
+    "protein": 8.1,
+    "iron": 0.9,
+    "calcium": 231.0,
+    "carbohydrate": 53.1,
+    "sodium": 72.0,
+    "vitamin_c": 0.0,
+    "folate": 11.0,
+    "fat": 32.3,
+    "zinc": 1.3,
+    "sugar": 52.4,
+    "magnesium": 65.0,
+    "vitamin_d": 0.0,
+    "vitamin_b12": 0.6,
+    "potassium": 444.0,
+    "fibre": 3.0,
+    "vitamin_a": 26.0
+   },
+   "piece": {
+    "kind": "piece",
+    "grams": 200
+   }
+  },
   "crisps": {
    "code": "06.007",
    "name": "Potato crisps",

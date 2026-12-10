@@ -24,7 +24,7 @@ FOODS = {
     "cheese": "01.027", "yoghurt": "01.011", "butter": "08.005", "oil": "08.235", "sweets": "09.106",
     "cake": "05.111", "fizzy_drink": "13.045", "salmon": "04.220", "beef": "03.138", "nuts": "06.107",
     "peas": "06.027", "spinach": "06.064", "kiwi": "06.539", "blueberries": "06.502", "avocado": "06.524",
-    "chocolate": "09.133", "crisps": "06.007", "orange_juice": "06.568", "honey": "09.003",
+    "chocolate": "09.133", "milk_chocolate": "09.017", "crisps": "06.007", "orange_juice": "06.568", "honey": "09.003",
     "liver_paste": "03.471", "peanut_butter": "06.559",
 }
 CODES = {"Protein": "protein", "Fett": "fat", "Karbo": "carbohydrate", "Fiber": "fibre", "Mono+Di": "sugar",
